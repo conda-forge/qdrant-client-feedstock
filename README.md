@@ -188,4 +188,5 @@ Feedstock Maintainers
 =====================
 
 * [@moritzwilksch](https://github.com/moritzwilksch/)
+* [@soapy1](https://github.com/soapy1/)
 
