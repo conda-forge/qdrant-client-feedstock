@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.20.1"
+  version: "1.21.0"
 
 package:
   name: qdrant-client
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/q/qdrant-client/qdrant_client-${{ version }}.tar.gz
-  sha256: 086bdc16b0421e79ed947bce905359e75730ef3c6cff13c92adbbf0bb7bbf445
+  sha256: c840b198551a32cc74dcb59392b30c6d5436cf3abce2938e55ff033e4570188d
 
 build:
   number: 0
